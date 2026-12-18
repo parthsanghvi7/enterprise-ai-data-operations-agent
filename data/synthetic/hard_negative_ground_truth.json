@@ -1,0 +1,652 @@
+[
+    {
+        "pair_id": "a95dae2f-a650-47a0-a466-058fbcc01dd3",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00401"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00386"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "61f55886-ab03-4a73-99fe-20e95496970f",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00402"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00266"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "95d52c8f-71d0-4ee8-a2b4-02cc7d607ad6",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00403"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00387"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "ecefbd1e-69f2-4f5e-b038-47935cb1d122",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00404"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00267"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "a2df1452-1939-423f-9ebc-0e03f0882b0d",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00405"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00388"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "a88fd6e2-2893-4f89-bc01-4167158fa80d",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00406"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00268"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "35086c17-a760-4e97-8f8e-6acd4491f5b4",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00407"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00389"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "59805e08-bedc-429b-9981-87fca921c721",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00408"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00269"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "03f63c52-9d2c-470a-854c-9b45b1ca28a9",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00409"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00390"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "2fe7bba5-165e-499f-99de-6483e35d5c88",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00410"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00270"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "5c94ad3c-09fc-4e6e-911b-27742e6fd445",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00411"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00391"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "a1d2556e-8bc7-40a3-919c-852288cea4ce",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00412"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00271"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "927ba530-2d47-4051-ae36-3dd1f48f5fd4",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00413"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00392"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "e804187d-ff80-4b1b-832d-36fa58e81826",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00414"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00272"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "f81feaad-1de4-49c6-bdf0-d2b24de5bd56",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00415"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00393"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "d825ae68-aae3-45ab-8760-66ff9bd6c5e3",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00416"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00273"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "e17f200a-1618-4b88-bc89-a522ddf92fc9",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00417"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00394"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "67a464fa-3406-4afa-a9ae-e07f82e900c7",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00418"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00274"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "a84fa3c4-8afc-473c-94ea-185623f0984f",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00419"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00395"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "d718d594-20f4-4333-a141-1093f5ea2fc6",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00420"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00275"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "145a7015-fa44-4128-bcb0-6e781baf09f8",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00421"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00396"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "24d2686f-7f95-439e-921a-2011db7c9284",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00422"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00276"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "1fd9a4fd-6d4d-4f9b-93b3-d9c3637a682c",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00423"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00397"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "f0683398-587e-48b6-be09-999ea0695532",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00424"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00277"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "618af9c4-77ae-4984-8814-dcdda209757c",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00425"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00398"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "db7a778c-6e0d-4789-ae46-fb67e7bdfb43",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00426"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00278"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "eefa438b-4ea5-44d5-a934-3761fdb52362",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00427"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00399"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "f8e644c6-0a52-4924-9e2d-2de21dd637fa",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00428"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00279"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "5b46979d-8a74-4a11-b64c-a162da66f3eb",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00429"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00400"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "c44defab-ca6b-4060-ae81-d0cc3167b005",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00430"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00280"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "8a76f150-2e28-45de-8b4f-d577cf86bc84",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00431"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00401"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "1eb3ad7c-95b1-4072-b128-da820fe6f4e1",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00432"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00281"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "36d3b57b-aca2-4ed3-98e7-c59d61048bcd",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00433"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00402"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "5b07a082-ae00-4ff8-9a16-748a6da32ded",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00434"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00282"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "53b60e65-612f-4895-a911-007ff06bdc8f",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00435"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00403"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "f2026c01-3fdb-499c-8469-16e3404c706e",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00436"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00283"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "e3d148a2-16c0-41c1-92c4-ee5374704cd9",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00437"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00404"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "3e9d761e-a586-4da7-b001-c340645c509f",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00438"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00284"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "014dfa5c-c41d-4dc9-af9a-e5619f37519b",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00439"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00405"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "1bda6b31-8e94-4cb4-b3fd-393ac0a775ab",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00440"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00285"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "e795f051-3c6d-4e9c-9a4e-5daff485d6c1",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00441"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00406"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "73969931-cea1-494b-a6d3-63c66030afe4",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00442"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00286"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "c40a94a4-0571-4d4c-abe7-3e23b5f29c0e",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00443"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00407"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "e1d1db4c-36d0-433a-92ec-61b133c20965",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00444"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00287"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "27098da5-5c57-4c5f-b749-f341da5ec682",
+        "scenario": "similar_name_same_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00445"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00408"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "7e8ec762-a70a-40ad-9bba-87a149be5dd4",
+        "scenario": "same_dob_gender",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00446"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00288"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "76b60f4d-e014-46a1-9337-8b82f5a1ea6a",
+        "scenario": "shared_email",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00447"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00409"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "35506b5c-c505-40be-85aa-c659a062eff0",
+        "scenario": "similar_name_shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00448"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00289"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "f8f3996b-8ffd-4116-813f-c9672d7977ef",
+        "scenario": "shared_phone",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00449"
+        },
+        "patient_b": {
+            "source_system_id": 2,
+            "source_patient_id": "S2-00410"
+        },
+        "is_duplicate": false
+    },
+    {
+        "pair_id": "3867c07e-6442-4351-9f77-9e73a2dceee0",
+        "scenario": "same_name_different_dob",
+        "patient_a": {
+            "source_system_id": 1,
+            "source_patient_id": "S1-00450"
+        },
+        "patient_b": {
+            "source_system_id": 3,
+            "source_patient_id": "S3-00290"
+        },
+        "is_duplicate": false
+    }
+]
