@@ -2,6 +2,7 @@
 
 from backend.tools.data_quality_tools import profile_patient_data
 from backend.tools.review_queue_tools import list_pending_review_cases
+from backend.tools.investigation_tools import investigate_review_case
 
 
 TOOL_REGISTRY = {
@@ -40,6 +41,35 @@ TOOL_REGISTRY = {
             "additionalProperties": False,
         },
         "function": list_pending_review_cases,
+    },
+    "investigate_review_case": {
+        "description": (
+            "Investigate an existing duplicate patient review case using "
+            "its saved investigation evidence and relevant healthcare MDM "
+            "policies. Returns read-only evidence and policy excerpts. "
+            "Does not make review decisions or modify patient records. "
+            "Human approval is always required."
+        ),
+        "parameters": {
+            "type": "object",
+            "properties": {
+                "review_case_id": {
+                    "type": "integer",
+                    "description": "Positive ID of an existing duplicate review case.",
+                },
+                "question": {
+                    "type": "string",
+                    "description": (
+                        "A specific question about the review case or the "
+                        "healthcare MDM policies relevant to its evidence. "
+                        "Maximum 1000 characters."
+                    ),
+                },
+            },
+            "required": ["review_case_id", "question"],
+            "additionalProperties": False,
+        },
+        "function": investigate_review_case,
     },
 }
 

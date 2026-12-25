@@ -7,13 +7,14 @@ def test_registry_contains_expected_tools():
     assert set(registry.TOOL_REGISTRY) == {
         "profile_patient_data",
         "list_pending_review_cases",
+        "investigate_review_case",
     }
 
 
 def test_get_tool_definitions_excludes_python_functions():
     definitions = registry.get_tool_definitions()
 
-    assert len(definitions) == 2
+    assert len(definitions) == 3
 
     for definition in definitions:
         assert "name" in definition
@@ -146,7 +147,7 @@ def test_execute_tool_rejects_missing_required_arguments():
 def test_get_openai_tool_definitions_uses_responses_api_format():
     definitions = registry.get_openai_tool_definitions()
 
-    assert len(definitions) == 2
+    assert len(definitions) == 3
 
     for definition in definitions:
         assert definition["type"] == "function"
@@ -166,3 +167,16 @@ def test_openai_tool_definitions_use_strict_compatible_schemas():
         assert schema["additionalProperties"] is False
 
         assert set(schema["properties"]) == set(schema["required"])
+
+def test_investigation_tool_requires_review_case_id_and_question():
+    tool = registry.TOOL_REGISTRY["investigate_review_case"]
+
+    assert set(tool["parameters"]["properties"]) == {
+        "review_case_id",
+        "question",
+    }
+    assert tool["parameters"]["required"] == [
+        "review_case_id",
+        "question",
+    ]
+    assert tool["parameters"]["additionalProperties"] is False
