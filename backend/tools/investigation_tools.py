@@ -11,6 +11,8 @@ from backend.knowledge.retriever import retrieve_knowledge
 DEFAULT_POLICY_TOP_K = 5
 MAX_QUESTION_LENGTH = 1000
 
+POLICY_CONTENT_TRUST_LABEL = "untrusted_reference_material"
+
 
 def _validate_review_case_id(review_case_id: int) -> None:
     """Require a positive integer review-case ID."""
@@ -158,7 +160,12 @@ def _build_policy_query(
 
 
 def _project_policy_matches(matches: Any) -> list[dict]:
-    """Convert retrieved policy chunks into JSON-compatible output."""
+    """
+    Convert retrieved policy chunks into JSON-compatible output.
+
+    Retrieved content is preserved, but explicitly labelled as untrusted
+    reference material. The label is metadata, not a content filter.
+    """
 
     projected_matches = []
 
@@ -171,6 +178,7 @@ def _project_policy_matches(matches: Any) -> list[dict]:
             "source_filename": match.source_filename,
             "section_path": match.section_path,
             "score": float(match.score),
+            "content_trust": POLICY_CONTENT_TRUST_LABEL,
             "content": match.content,
         })
 
@@ -255,6 +263,7 @@ def investigate_review_case(
         "policy_retrieval": {
             "query": retrieval_response.query,
             "namespace": retrieval_response.namespace,
+            "content_trust": POLICY_CONTENT_TRUST_LABEL,
             "match_count": len(policy_matches),
             "matches": policy_matches,
         },
